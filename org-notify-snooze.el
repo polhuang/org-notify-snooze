@@ -100,7 +100,7 @@ Example: 86400 (1 day). Nil = never auto-expire."
 
   ;; 4) Persistence
   (org-notify-snooze--load)
-  (add-hook 'kill-emacs-hook #'org-notify-snooze--save))
+  (add-hook 'kill-emacs-hook #'org-notify-snooze--save)))
 
 (provide 'org-notify-snooze)
 ;;; org-notify-snooze.el ends here
